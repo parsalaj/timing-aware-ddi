@@ -1,0 +1,9 @@
+*.csv
+*.csv.gz
+*.png
+*.log
+*.out
+*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
