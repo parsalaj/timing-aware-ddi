@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the article named in the README."
+title: "SQL and modeling code for timing-aware inpatient drug-drug interaction detection"
+abstract: "SQL and Python code for a MIMIC-IV study of timing-aware inpatient drug-drug interaction detection. The SQL builds the detection layer on MIMIC-IV v3.1 in BigQuery, and the Python scripts fit and evaluate the models that rank admissions for pharmacist review at discharge."
+type: software
+version: 1.0.0
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/parsalaj/timing-aware-ddi"
+authors:
+  - given-names: Parsa
+    family-names: Lajmiri
+    affiliation: Brown University
+    orcid: "https://orcid.org/0009-0000-1648-9742"
+references:
+  - type: article
+    title: "Timing-Aware Inpatient Drug-Drug Interaction Detection and Interpretable Prioritization for Pharmacist Review at Discharge: A MIMIC-IV Study"
+    authors:
+      - given-names: Parsa
+        family-names: Lajmiri
+      - given-names: Matthew
+        family-names: Holman
+      - given-names: Thomas
+        family-names: Moore
+      - given-names: Arran
+        family-names: Rounds
+      - given-names: Victor M.
+        family-names: Damptey
+    journal: "ConductScience Journal"
+    year: 2026
+    status: in-press
+  - type: data
+    title: "Timing-aware inpatient drug-drug interaction detection and interpretable prioritization for pharmacist review at discharge: supplementary data and code"
+    authors:
+      - given-names: Parsa
+        family-names: Lajmiri
+      - given-names: Matthew
+        family-names: Holman
+      - given-names: Thomas
+        family-names: Moore
+      - given-names: Arran
+        family-names: Rounds
+      - given-names: Victor M.
+        family-names: Damptey
+    doi: 10.55157/csd.ddi.2026.001
+    year: 2026
